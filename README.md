@@ -11,6 +11,9 @@ parsePrice("$18.75");
 
 parsePrice("$1,299.50");
 // 1299.5
+
+parsePrice("  $2,405.60  ");
+// 2405.6
 ```
 
 The parser accepts an optional dollar-sign prefix, comma separators, and
